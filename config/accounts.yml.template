@@ -1,0 +1,41 @@
+accounts:
+
+  Copernicus:
+    username: ''
+    password: ''
+    apitoken: null
+
+  IHEWA_GUESS:
+    username: ''
+    password: ''
+    apitoken: null
+
+  NASA:
+    username: 'YOUR_EARTHDATA_USERNAME'
+    password: 'YOUR_EARTHDATA_PASSWORD'
+    apitoken: null
+
+  ECMWF:
+    username: 'YOUR_EMAIL@example.com'
+    password: 'YOUR_ECMWF_PASSWORD'
+    apitoken: ''
+
+  GLEAM:
+    username: 'YOUR_GLEAM_USERNAME'
+    password: 'YOUR_GLEAM_PASSWORD'
+    apitoken: null
+
+  IHEWA:
+    username: ''
+    password: ''
+    apitoken: null
+
+  PODAAC:
+    username: ''
+    password: ''
+    apitoken: null
+
+  VITO:
+    username: ''
+    password: ''
+    apitoken: null

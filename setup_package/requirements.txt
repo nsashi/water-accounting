@@ -1,0 +1,60 @@
+# Water Accounting Tools - Python Dependencies
+# Install with: pip install -r requirements.txt
+# IMPORTANT: Install GDAL wheel FIRST (see SETUP_GUIDE_v2.md §3.1)
+#   pip install wheels/GDAL-3.12.2-cp313-cp313-win_amd64.whl
+#   pip install wheels/fiona-1.10.1-cp313-cp313-win_amd64.whl
+#   pip install wheels/netcdf4-1.7.4-cp313-cp313-win_amd64.whl
+# Then: pip install -r requirements.txt
+
+# --- Core Scientific Stack ---
+numpy>=1.20
+pandas>=1.3
+scipy>=1.7
+xarray>=0.19
+
+# --- Geospatial (GDAL must be pre-installed from wheel) ---
+rasterio>=1.2
+shapely>=1.8
+pyproj>=3.0
+fiona>=1.8
+rasterstats>=0.14
+affine>=2.3
+
+# --- NetCDF and Climate ---
+cftime>=1.5
+# netCDF4 installed from wheel (see above)
+
+# --- NASA / MODIS data download ---
+earthaccess==0.16.0
+
+# --- Data download and web ---
+requests>=2.25
+beautifulsoup4>=4.9
+paramiko>=2.7
+PyYAML>=5.4
+
+# --- Visualization ---
+matplotlib>=3.4
+pillow>=8.0
+scikit-image>=0.18
+
+# --- PDF export (SVG -> PDF for WA+ sheets) ---
+svglib>=1.5
+reportlab>=3.6
+# cairosvg>=2.5  # optional — preferred if GTK3 runtime is installed (Windows)
+
+# --- Utilities ---
+click>=7.0
+joblib>=1.0
+psutil>=5.8
+cryptography>=3.4
+geopy>=2.0
+python-dateutil>=2.8
+future>=0.18
+
+# --- Jupyter ---
+jupyterlab>=3.0
+
+# --- Build tools ---
+setuptools>=45
+wheel

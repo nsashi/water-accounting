@@ -1,0 +1,73 @@
+# === Credentials — NEVER commit ===
+config/accounts.yml
+config/accounts.yml-credential
+config/accounts.yml-encrypted
+.netrc
+*.key
+*.pem
+
+# === Downloaded data and outputs — too large for git ===
+test_data/
+output/
+data/FINAL_IRRIGATION_TIFF_2000_2015/
+data/reclassifying_rasters/
+data/*.zip
+
+# === Global static data — large files, must be downloaded manually (see SETUP_GUIDE_v2.md §8) ===
+data/global_static/
+
+# === Duplicate wheels in setup_package (canonical copy is in wheels/) ===
+setup_package/wheels/
+
+# === Python cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+.installed.cfg
+*.spec
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# === Virtual environments ===
+venv/
+.venv/
+env/
+water_accounting_env/
+*.venv
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === Logs and temp ===
+*.log
+*.tmp
+*.bak
+_ul/
+__pycache__/
+
+# === Large binary / wheel files (keep wheels/ folder but not extra large files) ===
+*.nc
+*.hdf
+*.hdf5
+*.h5
+# keep .whl in wheels/ intentionally — do NOT add *.whl here
+
+# === Office temp files ===
+~$*.docx
+~$*.xlsx
+~$*.pptx
